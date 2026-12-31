@@ -5,8 +5,10 @@ Use them in modded or private lobbies only. Modding normal public lobbies can ge
 
 | Mod | What it does | Keys |
 |---|---|---|
-| LucioKeys | Keyboard and mouse play | see source |
-| LucioExtras | Blue menu, swim fix, green hand markers, private modded rooms | |
+| LucioKeys | Keyboard and mouse play, and the mod menu | F1 opens the menu |
+| LucioMenuPlus | Red [RishuYtMenu] look, yellow clicking dot in VR, WalkSim and Freeze me buttons, WalkSim arm fix | S+L (Freeze me) |
+| LucioModded | Makes the private code LUCIO a modded lobby when you create it | |
+| LucioExtras | Swim fix, green hand markers, private modded rooms | |
 | WalkToggle | Switches WalkSim on and off (modded rooms only) | Ctrl+Shift+S |
 | StopAll | Turns every mod off until restart | Ctrl+S+T+O+P |
 | NoFocus | Keys work when the game window is not selected | F8 |
